@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" role="img" aria-labelledby="title desc">
+  <title id="title">486 Girl portrait handheld concept</title>
+  <desc id="desc">Illustrative size comparison between the original Game Boy and a proposed 486 Girl handheld with a 3.5-inch display, game controls and an 85 by 48 mm KeebDeck. The nominal 90 by 148 mm envelope is a starting point, not a requirement. Actual dimensions may increase to meet electrical, thermal, mechanical and ergonomic needs.</desc>
+  <rect width="680" height="680" fill="#f5f4ef"/>
+  <g fill="#25272b" font-family="Arial, Helvetica, sans-serif">
+    <text x="340" y="32" text-anchor="middle" font-size="20" font-weight="bold">486 Girl · portrait form-factor exploration</text>
+    <text x="340" y="53" text-anchor="middle" font-size="12" fill="#62656a">Concept only · nominal dimensions · not an engineering drawing</text>
+  </g>
+  <g transform="translate(0 44) scale(2)">
+    <rect x="22" y="15" width="144" height="236.8" rx="9" fill="#c5c1b8" stroke="#888880"/>
+    <rect x="34" y="28" width="120" height="104" rx="5" fill="#6b6d72"/>
+    <rect x="47" y="39" width="94" height="80" rx="2" fill="#899659"/>
+    <path d="M40 158h12v-12h12v12h12v12H64v12H52v-12H40z" fill="#333439"/>
+    <circle cx="120" cy="166" r="10" fill="#92365b"/>
+    <circle cx="144" cy="153" r="10" fill="#92365b"/>
+    <rect x="67" y="205" width="21" height="6" rx="3" fill="#777" transform="rotate(-20 77 208)"/>
+    <rect x="97" y="205" width="21" height="6" rx="3" fill="#777" transform="rotate(-20 107 208)"/>
+    <line x1="121" y1="228" x2="113" y2="242" stroke="#777" stroke-width="3" stroke-linecap="round"/>
+    <line x1="127" y1="228" x2="119" y2="242" stroke="#777" stroke-width="3" stroke-linecap="round"/>
+    <line x1="133" y1="228" x2="125" y2="242" stroke="#777" stroke-width="3" stroke-linecap="round"/>
+    <line x1="139" y1="228" x2="131" y2="242" stroke="#777" stroke-width="3" stroke-linecap="round"/>
+    <line x1="145" y1="228" x2="137" y2="242" stroke="#777" stroke-width="3" stroke-linecap="round"/>
+    <rect x="181" y="15" width="144" height="236.8" rx="9" fill="#c5c1b8" stroke="#888880"/>
+    <rect x="194" y="25" width="118" height="91" rx="3" fill="#34363b"/>
+    <rect x="196" y="27" width="114" height="85.5" fill="#141a24"/>
+    <g font-family="monospace">
+      <text x="201" y="40" font-size="6.5" fill="#b5c1d1">486 GIRL</text>
+      <text x="201" y="52" font-size="6.5" fill="#b5c1d1">FreeDOS</text>
+      <text x="201" y="65" font-size="8" fill="white">C:\&gt;_</text>
+    </g>
+    <path d="M195 137h10v-10h10v10h10v10h-10v10h-10v-10h-10z" fill="#333439"/>
+    <circle cx="287" cy="144" r="9" fill="#92365b"/>
+    <circle cx="309" cy="132" r="9" fill="#92365b"/>
+    <rect x="236" y="148" width="14" height="5" rx="2" fill="#85858a"/>
+    <rect x="255" y="148" width="14" height="5" rx="2" fill="#85858a"/>
+    <rect x="185" y="167" width="136" height="76.8" rx="3" fill="#242629"/>
+    <rect x="188" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M190.5 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="198.1" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M200.6 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="208.2" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M210.7 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="218.3" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M220.8 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="228.4" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M230.9 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="238.5" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M241 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="248.6" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M251.1 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="258.7" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M261.2 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="268.8" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M271.3 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="278.9" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M281.4 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="289" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M291.5 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="299.1" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M301.6 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="309.2" y="170" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M311.7 175h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="188" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M190.5 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="198.1" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M200.6 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="208.2" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M210.7 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="218.3" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M220.8 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="228.4" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M230.9 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="238.5" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M241 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="248.6" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M251.1 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="258.7" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M261.2 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="268.8" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M271.3 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="278.9" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M281.4 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="289" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M291.5 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="299.1" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M301.6 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="309.2" y="181.8" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M311.7 186.8h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="188" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M190.5 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="198.1" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M200.6 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="208.2" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M210.7 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="218.3" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M220.8 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="228.4" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M230.9 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="238.5" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M241 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="248.6" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M251.1 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="258.7" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M261.2 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="268.8" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M271.3 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="278.9" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M281.4 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="289" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M291.5 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="299.1" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M301.6 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="309.2" y="193.6" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M311.7 198.6h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="188" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M190.5 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="198.1" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M200.6 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="208.2" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M210.7 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="218.3" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M220.8 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="228.4" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M230.9 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="238.5" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M241 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="248.6" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M251.1 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="258.7" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M261.2 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="268.8" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M271.3 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="278.9" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M281.4 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="289" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M291.5 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="299.1" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M301.6 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="309.2" y="205.4" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M311.7 210.4h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="188" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M190.5 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="198.1" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M200.6 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="208.2" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M210.7 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="218.3" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M220.8 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="228.4" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M230.9 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="238.5" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M241 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="248.6" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M251.1 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="258.7" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M261.2 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="268.8" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M271.3 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="278.9" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M281.4 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="289" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M291.5 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="299.1" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M301.6 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="309.2" y="217.2" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M311.7 222.2h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="188" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M190.5 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="198.1" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M200.6 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="208.2" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M210.7 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="218.3" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M220.8 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="228.4" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M230.9 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="238.5" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M241 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="248.6" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M251.1 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="258.7" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M261.2 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="268.8" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M271.3 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="278.9" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M281.4 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="289" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M291.5 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="299.1" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M301.6 234h3" stroke="#bbb" stroke-width=".8"/>
+    <rect x="309.2" y="229" width="8.2" height="9.5" rx="1.5" fill="#52545c"/><path d="M311.7 234h3" stroke="#bbb" stroke-width=".8"/>
+    <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#25272b">
+      <text x="94" y="271" font-size="12" font-weight="bold">Original Game Boy</text>
+      <text x="253" y="271" font-size="12" font-weight="bold">486 Girl concept</text>
+      <text x="94" y="288" font-size="11">90 × 148 mm</text>
+      <text x="253" y="288" font-size="11">~90 × 148 mm (illustrative)</text>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#62656a" text-anchor="middle" font-size="12">
+    <text x="340" y="640">3.5″ 4:3 display concept · dedicated controls · 85 × 48 mm KeebDeck zone</text>
+    <text x="340" y="659">Keys and controls are schematic. Allow larger dimensions as packaging demands.</text>
+  </g>
+</svg>
